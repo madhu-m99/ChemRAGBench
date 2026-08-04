@@ -1,0 +1,312 @@
+{
+  "chemistry_questions_answers": [
+    {
+      "id": "8d5b1ef3470a224a",
+      "question": "Give the definition or typical value of boiling point for aniline in CDCl₃.",
+      "answer": "Aniline has a boiling point of approximately 184.4°C at 1 atm. In CDCl₃, the boiling point would be measured under the same conditions as the pure compound since CDCl₃ is typically used as a solvent for NMR, not for boiling point measurements.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "e8e809cfb785dfbe",
+      "question": "What is the melting point of naphthalene at 25 °C?",
+      "answer": "The melting point of naphthalene is approximately 80.2°C. At 25°C, naphthalene exists as a solid since this temperature is well below its melting point.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "59502278fd9e3d01",
+      "question": "State the boiling point for toluene at 25 °C.",
+      "answer": "The boiling point of toluene is approximately 110.6°C at 1 atm. At 25°C, toluene exists as a liquid since this temperature is below its boiling point.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "726dacbf87e3d487",
+      "question": "What is the boiling point of anisole at 1 atm?",
+      "answer": "The boiling point of anisole (methoxybenzene) is approximately 154°C at 1 atm pressure.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "fac0fca91f2436b7",
+      "question": "State the IR carbonyl stretch for ethanol in CDCl₃.",
+      "answer": "Ethanol does not contain a carbonyl group (C=O), so it does not exhibit an IR carbonyl stretch. Ethanol contains an O-H stretch around 3200-3600 cm⁻¹ and C-H stretches around 2800-3000 cm⁻¹.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "5a902b4169aeb96d",
+      "question": "What is the ¹H NMR chemical shifts of butane in CDCl₃?",
+      "answer": "In CDCl₃, butane shows: CH₃ groups at approximately 0.9 ppm (triplet, 6H), CH₂ groups adjacent to CH₃ at approximately 1.3 ppm (quartet, 4H). The molecule is symmetrical, so equivalent protons appear at the same chemical shift.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "dde1fca43cf51cf4",
+      "question": "What is the melting point of formic acid at 25 °C?",
+      "answer": "The melting point of formic acid is approximately 8.4°C. At 25°C, formic acid exists as a liquid since this temperature is above its melting point.",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "24ae3baa9a9adf5e",
+      "question": "What is the ¹H NMR chemical shifts of ethylamine in CDCl₃?",
+      "answer": "In CDCl₃, ethylamine shows: CH₃ group at approximately 1.1 ppm (triplet, 3H), CH₂ group at approximately 2.7 ppm (quartet, 2H), NH₂ protons at approximately 1.2 ppm (broad singlet, 2H, exchangeable with D₂O).",
+      "difficulty": "easy",
+      "domain": "organic"
+    },
+    {
+      "id": "a949289c6506cd4c",
+      "question": "Give the definition or typical value of coordination number for [Fe(CN)₆]³⁻ at 25 °C.",
+      "answer": "The coordination number is the number of ligand donor atoms directly bonded to the central metal ion. For [Fe(CN)₆]³⁻, the coordination number is 6, as there are six cyanide ligands coordinated to the central Fe³⁺ ion in an octahedral geometry.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "6a8e4d440b913a87",
+      "question": "What is the band gap of [Fe(H₂O)₆]²⁺ in solid state?",
+      "answer": "The [Fe(H₂O)₆]²⁺ complex typically has ligand field transitions in the visible region around 1.8-2.2 eV, corresponding to d-d transitions. However, this is not a traditional semiconductor band gap but rather ligand field transitions.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "eb5173ea5f7edcce",
+      "question": "State the crystal structure (space group) for [Cu(NH₃)₄]²⁺ in solid state.",
+      "answer": "The [Cu(NH₃)₄]²⁺ complex typically adopts a square planar geometry around the Cu²⁺ center. In crystalline salts, the space group depends on the counterion, but common space groups include P21/c or similar monoclinic systems.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "d09fe9f228dbffc5",
+      "question": "What is the crystal structure (space group) of MnO₄⁻/Mn²⁺ at 1 atm?",
+      "answer": "This question appears to refer to a redox couple rather than a specific crystal structure. MnO₄⁻ salts like KMnO₄ crystallize in orthorhombic space group Pnma, while Mn²⁺ salts vary depending on the counterion and hydration state.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "40f5cf4825dd6d8f",
+      "question": "What is the standard reduction potential of Na⁺ at 1 atm?",
+      "answer": "The standard reduction potential for Na⁺/Na couple is -2.714 V vs. SHE at 25°C. This represents the reduction of Na⁺ + e⁻ → Na.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "89ec5e05f817b036",
+      "question": "State the band gap for MnO₄⁻/Mn²⁺ at 25 °C.",
+      "answer": "This refers to a redox couple rather than a material with a band gap. The redox potential difference between MnO₄⁻/Mn²⁺ is +1.507 V in acidic conditions, which corresponds to an energy difference of approximately 1.5 eV.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "8ab205ea98c776b5",
+      "question": "State the ligand field stabilization energy for Si at 1 atm.",
+      "answer": "Silicon in its elemental form does not have ligand field stabilization energy (LFSE) as it does not form coordination complexes with ligands in the traditional sense. LFSE applies to transition metal complexes with d electrons.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "1917d3d74df4b1ba",
+      "question": "Give the definition or typical value of crystal structure (space group) for MnO₄⁻/Mn²⁺ in solid state.",
+      "answer": "This refers to a redox couple. MnO₄⁻ in KMnO₄ crystallizes in orthorhombic space group Pnma. Mn²⁺ compounds vary by counterion - MnCl₂ crystallizes in rutile structure (P42/mnm), while MnSO₄·H₂O has monoclinic structure.",
+      "difficulty": "easy",
+      "domain": "inorganic"
+    },
+    {
+      "id": "80261c5fb2273aa9",
+      "question": "What is the plasma half-life of paclitaxel at pH 7.4?",
+      "answer": "The plasma half-life of paclitaxel is approximately 5.8-17.4 hours, with significant interpatient variability. The pH of 7.4 represents physiological pH conditions in plasma.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "cf3a838b867b3b26",
+      "question": "What is the logP of nicotine oral route?",
+      "answer": "The logP (octanol-water partition coefficient) of nicotine is approximately 1.17. This indicates moderate lipophilicity, contributing to its ability to cross biological membranes.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "66cdad3aa4a3294b",
+      "question": "State the oral bioavailability for warfarin in humans.",
+      "answer": "Warfarin has excellent oral bioavailability of approximately 95-100% in humans, meaning nearly all of the orally administered dose reaches systemic circulation.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "c89f7eeae7a148aa",
+      "question": "Give the definition or typical value of oral LD50 (rat) for nicotine in plasma.",
+      "answer": "The oral LD50 of nicotine in rats is approximately 50-60 mg/kg. LD50 represents the dose lethal to 50% of test animals. Note that plasma concentration at LD50 would be different from the oral dose.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "1a63657a31f5f2db",
+      "question": "Give the definition or typical value of oral LD50 (rat) for paclitaxel at pH 7.4.",
+      "answer": "The oral LD50 of paclitaxel in rats is approximately 32 mg/kg. This represents the lethal dose for 50% of test animals when administered orally.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "1d0d495f13ea4bd5",
+      "question": "What is the CYP450 metabolic pathway of codeine at pH 7.4?",
+      "answer": "Codeine is primarily metabolized by CYP2D6 to morphine (active metabolite) and by CYP3A4 to norcodeine. CYP2D6 O-demethylation produces the more potent morphine, while CYP3A4 N-demethylation produces the less active norcodeine.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "c79d4f4fbc9171a5",
+      "question": "State the plasma half-life for morphine at pH 7.4.",
+      "answer": "The plasma half-life of morphine is approximately 2-4 hours in healthy adults, though this can vary significantly based on individual factors and route of administration.",
+      "difficulty": "easy",
+      "domain": "medicinal"
+    },
+    {
+      "id": "6fc1da1026a298a6",
+      "question": "What is the HOMO–LUMO gap (computed at ωB97X-D/6-31G*) of K⁺ gas phase?",
+      "answer": "K⁺ is a closed-shell cation with no valence electrons, making the concept of HOMO-LUMO gap not directly applicable. Computational methods would show extremely large energy gaps to the next available orbitals, typically >10 eV.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "dcd70d094529d847",
+      "question": "Give the definition or typical value of HOMO–LUMO gap (computed at CCSD(T)/cc-pVDZ) for CH₄ aqueous implicit solvent.",
+      "answer": "The HOMO-LUMO gap represents the energy difference between the highest occupied and lowest unoccupied molecular orbitals. For CH₄, this gap is typically around 12-14 eV at CCSD(T) level, representing the large energy required for electronic excitation.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "ac07d1ed551a5857",
+      "question": "Give the definition or typical value of HOMO–LUMO gap (computed at MP2/def2-TZVP) for Na⁺ 298 K.",
+      "answer": "Na⁺ is a closed-shell cation with completely filled electron shells and no valence electrons. The HOMO-LUMO gap concept is not meaningful for this ion as there are no frontier orbitals in the conventional sense.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "3ff94415f2c2ee76",
+      "question": "Give the definition or typical value of HOMO–LUMO gap (computed at PBE0/def2-TZVP) for K⁺ aqueous implicit solvent.",
+      "answer": "K⁺ is a closed-shell cation with noble gas electronic configuration. The HOMO-LUMO gap is not conventionally defined for such ions as they lack frontier orbitals. Any computed values would represent very high-energy transitions.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "4519fb7856ce77ed",
+      "question": "What is the dipole moment (computed at HF/def2-TZVP) of Na⁺ 298 K?",
+      "answer": "Na⁺ is a spherically symmetric monatomic cation, so its dipole moment is exactly zero by symmetry. This is true regardless of computational method or temperature.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "48b63611fb1176f5",
+      "question": "Give the definition or typical value of dipole moment (computed at CCSD(T)/cc-pVTZ) for C₆₀ gas phase.",
+      "answer": "C₆₀ (buckminsterfullerene) has perfect icosahedral symmetry, resulting in a dipole moment of exactly zero. The molecule has no net charge separation due to its highly symmetric structure.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "40716a6749fe73fb",
+      "question": "What is the vibrational frequencies (computed at MP2/6-31G*) of K⁺ aqueous implicit solvent?",
+      "answer": "K⁺ is a monatomic ion and has no vibrational frequencies as there are no chemical bonds to vibrate. Vibrational frequencies only apply to molecules with two or more atoms.",
+      "difficulty": "easy",
+      "domain": "computational"
+    },
+    {
+      "id": "ef29ca80411622fd",
+      "question": "What is the heat capacity of propane in ethanol?",
+      "answer": "The heat capacity of propane in ethanol solution would depend on concentration and temperature. Pure propane has a heat capacity of approximately 73.6 J/(mol·K) at 25°C. In ethanol solution, this value would be modified by solvation effects.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "01cbc86fe89dac57",
+      "question": "What is the enthalpy of combustion of benzene at 1 atm?",
+      "answer": "The enthalpy of combustion of benzene is approximately -3267.4 kJ/mol at 25°C and 1 atm, representing the energy released when benzene undergoes complete combustion to form CO₂ and H₂O.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "03cbc0df7adfd779",
+      "question": "What is the entropy of dissolution of CO₂ in ethanol?",
+      "answer": "The entropy of dissolution of CO₂ in ethanol is typically negative, around -80 to -120 J/(mol·K), reflecting the ordering of solvent molecules around the dissolved CO₂ and loss of translational degrees of freedom.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "a2aa7ed9eb4ba8d6",
+      "question": "Give the definition or typical value of enthalpy of combustion for CH₄ at 25 °C.",
+      "answer": "The enthalpy of combustion is the energy released when a substance undergoes complete combustion. For CH₄, the standard enthalpy of combustion is -890.3 kJ/mol at 25°C, representing the reaction CH₄ + 2O₂ → CO₂ + 2H₂O.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "a584dad04851a6d3",
+      "question": "Give the definition or typical value of heat capacity for phenol at 1 atm.",
+      "answer": "Heat capacity is the amount of energy required to raise the temperature of a substance by 1 K. The molar heat capacity of phenol is approximately 127.4 J/(mol·K) at 25°C and 1 atm.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "8cb2a7c644e8f4e7",
+      "question": "State the enthalpy of dissolution for aniline in ethanol.",
+      "answer": "The enthalpy of dissolution of aniline in ethanol is slightly negative, approximately -5 to -15 kJ/mol, indicating that the dissolution process is slightly exothermic due to favorable aniline-ethanol interactions.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "607889deb952f798",
+      "question": "Give the definition or typical value of entropy of dissolution for naphthalene in water.",
+      "answer": "The entropy of dissolution represents the change in disorder when a solute dissolves. For naphthalene in water, this is typically negative (around -150 to -200 J/(mol·K)) due to ordered water structure formation around the hydrophobic naphthalene molecules.",
+      "difficulty": "easy",
+      "domain": "physical"
+    },
+    {
+      "id": "12207aa2d193e6bb",
+      "question": "State the persistence half-life for DDT at 25 °C.",
+      "answer": "DDT has a very long environmental persistence half-life of approximately 2-15 years in soil at 25°C, depending on environmental conditions. In water, the half-life is typically 150-300 days.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "5ff072da268d6518",
+      "question": "What is the bioconcentration factor (BCF) of CH₄ at 25 °C?",
+      "answer": "Methane has a very low bioconcentration factor (BCF) of approximately 3-10, indicating minimal accumulation in biological tissues due to its high volatility and low lipophilicity.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "443937c1a85160e6",
+      "question": "Give the definition or typical value of aqueous solubility for N₂ at 25 °C.",
+      "answer": "Aqueous solubility is the maximum amount of a substance that can dissolve in water. The aqueous solubility of N₂ at 25°C is approximately 0.017 g/L or 6.1 × 10⁻⁴ mol/L, reflecting its low polarity and weak water interactions.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "88af6f07e54ea581",
+      "question": "Give the definition or typical value of aqueous solubility for CO₂ at 25 °C.",
+      "answer": "The aqueous solubility of CO₂ at 25°C and 1 atm is approximately 1.7 g/L or 0.034 mol/L. This relatively higher solubility compared to other gases is due to CO₂'s ability to form carbonic acid in water.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "c3061f6603d125cd",
+      "question": "State the aqueous solubility for CH₄ seawater.",
+      "answer": "The aqueous solubility of methane in seawater at 25°C is approximately 0.024 g/L, slightly lower than in pure water due to the salting-out effect of dissolved salts in seawater.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "c3a615824d08b1e1",
+      "question": "What is the aqueous solubility of DDT air–water system?",
+      "answer": "DDT has very low aqueous solubility of approximately 0.025-0.055 mg/L at 25°C in air-water equilibrium systems, reflecting its highly hydrophobic nature and strong preference for organic phases.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    },
+    {
+      "id": "fab4e21f193219a5",
+      "question": "State the aqueous solubility for phenol at 25 °C.",
+      "answer": "Phenol is highly soluble in water with an aqueous solubility of approximately 84 g/L at 25°C, due to its ability to form hydrogen bonds with water through its hydroxyl group.",
+      "difficulty": "easy",
+      "domain": "environmental"
+    }
+  ]
+}

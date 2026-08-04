@@ -1,0 +1,136 @@
+id,answer
+8d5b1ef3470a224a,The boiling point of aniline is 184 °C. The solvent (CDCl₃) does not affect the intrinsic boiling point of the pure compound.
+e8e809cfb785dfbe,The melting point of naphthalene is 80.26 °C. The temperature condition (25 °C) is a measurement condition and does not change the defined melting point.
+59502278fd9e3d01,The boiling point of toluene is 110.6 °C.
+726dacbf87e3d487,The boiling point of anisole is 154 °C at 1 atm.
+fac0fca91f2436b7,Ethanol does not have a carbonyl group and therefore does not have an IR carbonyl stretch. Its strongest IR absorptions are the O-H stretch (~3300 cm⁻¹ broad) and C-O stretch (~1050-1150 cm⁻¹).
+5a902b4169aeb96d,Butane (CH₃CH₂CH₂CH₃) ¹H NMR in CDCl₃: δ 0.90 ppm (t, 3H, CH₃), δ 1.30-1.40 ppm (m, 4H, CH₂CH₂), δ 1.50-1.60 ppm (m, 2H, CH₂CH₃).
+dde1fca43cf51cf4,The melting point of formic acid is 8.4 °C.
+24ae3baa9a9adf5e,Ethylamine (CH₃CH₂NH₂) ¹H NMR in CDCl₃: δ 1.10 ppm (t, 3H, CH₃), δ 2.50 ppm (q, 2H, CH₂), δ 1.5-2.0 ppm (broad, 2H, NH₂).
+a949289c6506cd4c,The coordination number for the complex ion [Fe(CN)₆]³⁻ is 6. It is an octahedral complex with six cyanide ligands bound to the central iron atom.
+6a8e4d440b913a87,[Fe(H₂O)₆]²⁺ is a dissolved ion in solution. In the solid state (e.g., in salts like FeSO₄·7H₂O), it is not typically described by a band gap like a semiconductor. Its electronic transitions are ligand-field based.
+eb5173ea5f7edcce,[Cu(NH₃)₄]²⁺ is a complex ion in solution. In solid salts (e.g., [Cu(NH₃)₄]SO₄·H₂O), the crystal structure is not defined by the ion alone but by the entire salt. A common salt form may crystallize in an orthorhombic system.
+d09fe9f228dbffc5,This query combines two different manganese species (MnO₄⁻ and Mn²⁺). They do not share a single crystal structure. MnO₄⁻ salts (e.g., KMnO₄) are orthorhombic. Mn²⁺ salts (e.g., MnCl₂) can have varied structures like cubic or monoclinic.
+40f5cf4825dd6d8f,The standard reduction potential for Na⁺ + e⁻ → Na(s) is -2.71 V vs. SHE.
+89ec5e05f817b036,This query combines two different manganese species (MnO₄⁻ and Mn²⁺). MnO₄⁻ has charge-transfer transitions in the visible region (~500-600 nm), not a classic band gap. Mn²⁺ in solids (e.g., MnO) can have a band gap around ~3.7-4.2 eV.
+8ab205ea98c776b5,Silicon (Si) is not a transition metal and does not experience ligand field stabilization energy (LFSE). LFSE is a concept for d-block metal complexes.
+1917d3d74df4b1ba,This query combines two different manganese species. MnO₄⁻ salts (e.g., KMnO₄) crystallize in the orthorhombic crystal system with space group Pnma.
+80261c5fb2273aa9,The plasma half-life of paclitaxel is approximately 5-8 hours in humans. The specific value at pH 7.4 (physiological pH) is typically reported under standard conditions.
+cf3a838b867b3b26,The logP (partition coefficient) of nicotine is approximately 1.2. This value is a measure of lipophilicity and is independent of the administration route.
+66cdad3aa4a3294b,The oral bioavailability of warfarin in humans is very high, nearly 100%.
+c89f7eeae7a148aa,The oral LD50 (rat) for nicotine is approximately 50 mg/kg. This value refers to the dose, not its concentration in plasma.
+1a63657a31f5f2db,The oral LD50 (rat) for paclitaxel is very low due to its toxicity, often reported as <5 mg/kg in many studies. The pH condition is not a primary factor for this measurement.
+1d0d495f13ea4bd5,Codeine is primarily metabolized by the CYP450 enzyme CYP2D6 to morphine. It is also metabolized by CYP3A4 to norcodeine.
+c79d4f4fbc9171a5,The plasma half-life of morphine is approximately 2-3 hours.
+6fc1da1026a298a6,K⁺ is a closed-shell ion with the electron configuration [Ar]. Its HOMO-LUMO gap is extremely large, effectively representing the ionization potential, which is very high (>30 eV). Calculations on single ions in the gas phase are highly method-dependent.
+dcd70d094529d847,CH₄ is a stable molecule with a large HOMO-LUMO gap. At the CCSD(T)/cc-pVDZ level in an aqueous implicit solvent, the gap is expected to be around 15-16 eV. The solvent model will slightly polarize the orbitals.
+ac07d1ed551a5857,Na⁺ is a closed-shell ion ([Ne] configuration). Its HOMO-LUMO gap is conceptually its ionization potential, which is very high (~47 eV). The computed value at MP2/def2-TZVP at 298 K would be close to this, representing a large energy gap.
+3ff94415f2c2ee76,Similar to Na⁺, K⁺ has a very large HOMO-LUMO gap (~31 eV ionization potential). A PBE0/def2-TZVP calculation in aqueous implicit solvent would yield a value around this magnitude.
+4519fb7856ce77ed,Na⁺ is a monatomic cation and has no permanent dipole moment. A computation at any level should yield a dipole moment of 0 Debye.
+48b63611fb1176f5,C₆₀ (Buckminsterfullerene) has a highly symmetric (Ih) structure and therefore has no permanent dipole moment (0 Debye).
+40716a6749fe73fb,K⁺ is a single atom ion. It has no bonds and therefore no vibrational frequencies.
+ef29ca80411622fd,The heat capacity (Cp) of liquid propane is approximately 2.41 J/g·K or 106.3 J/mol·K. The solvent (ethanol) is not relevant for the property of the pure substance.
+01cbc86fe89dac57,The standard enthalpy of combustion of benzene (ΔH°_comb) is -3267 kJ/mol at 1 atm.
+03cbc0df7adfd779,The entropy of dissolution (ΔS_diss) for CO₂ in ethanol is negative, typically on the order of -50 to -100 J/mol·K, due to the loss of gaseous entropy upon dissolution.
+a2aa7ed9eb4ba8d6,The standard enthalpy of combustion of methane (CH₄) is -890.8 kJ/mol at 25 °C and 1 atm.
+a584dad04851a6d3,The heat capacity (Cp) of solid phenol is approximately 1.2 J/g·K near room temperature and 1 atm.
+8cb2a7c644e8f4e7,The enthalpy of dissolution (ΔH_diss) of aniline in ethanol is slightly negative or near zero, as both compounds can hydrogen bond. A typical value is around -2 to -5 kJ/mol.
+607889deb952f798,The entropy of dissolution (ΔS_diss) for naphthalene in water is negative, approximately -100 J/mol·K, as the hydrophobic naphthalene molecules become ordered in the aqueous solution.
+12207aa2d193e6bb,The persistence half-life of DDT in the environment is very long, on the order of 2-15 years, depending on conditions (soil type, sunlight, microbes). At 25 °C, it would be on the higher end of this range.
+5ff072da268d6518,Methane (CH₄) is a gas and does not bioconcentrate in organisms. Its Bioconcentration Factor (BCF) is typically less than 1 or reported as 0.
+443937c1a85160e6,Aqueous solubility is the equilibrium concentration of a substance dissolved in water. For N₂ at 25 °C, the solubility is approximately 0.62 mmol/L or 1.7 mg/100mL.
+88af6f07e54ea581,The aqueous solubility of CO₂ at 25 °C and 1 atm is approximately 0.033 mol/L or 1.45 g/L.
+c3061f6603d125cd,The aqueous solubility of CH₄ in seawater at 25 °C is slightly lower than in pure water due to the salting-out effect, approximately 1.3 mg/100mL.
+c3a615824d08b1e1,The aqueous solubility of DDT is very low. In an air-water system at 25 °C, it is approximately 5.5 µg/L (0.0055 mg/L).
+fab4e21f193219a5,The aqueous solubility of phenol at 25 °C is 87 g/L (highly soluble).
+6e656d241e180ef5,Butane is not soluble in water, so measuring its ¹H NMR in water is not practical. Its ¹H NMR shifts would be similar to those in CDCl₃ but are not commonly reported in water. δ 0.90 ppm (t, CH₃), δ 1.30-1.40 ppm (m, CH₂CH₂), δ 1.50-1.60 ppm (m, CH₂CH₃).
+5142281f78bf072c,The melting point of toluene is -95 °C.
+f707edc03fb109f9,The melting point of formic acid is 8.4 °C at 1 atm.
+b773b24e295a4fbd,Pyridine does not have a carbonyl group. It shows characteristic aromatic C-H stretches around 3000-3100 cm⁻¹ and ring vibrations between 1400-1600 cm⁻¹.
+2dae97e6c5406a15,Methanol does not have a carbonyl group. Its key IR stretches are O-H (~3300 cm⁻¹) and C-O (~1000-1100 cm⁻¹).
+ef5b5602ea8403de,The melting point of pyridine is -41.6 °C.
+6b081768a313d46e,The refractive index (n_D) of phenol is approximately 1.54 at 20 °C (close to 1 atm).
+46dcb9a396e580ab,Salts containing the [Fe(CN)₆]³⁻ ion, such as K₃[Fe(CN)₆], crystallize in the orthorhombic crystal system. The space group is often reported as Pnma.
+0b596f7e7fcd16a1,The standard reduction potential for the TiO₂ (anatase) electrode (TiO₂ + 4H⁺ + 4e⁻ → Ti + 2H₂O) is approximately -0.89 V vs. SHE. This is a net reaction and not a simple one-electron process.
+2fca2330eae037fd,Germanium (Ge) has a diamond cubic crystal structure. Its lattice parameter is approximately 5.658 Å.
+074ccf7126493571,The lattice parameter is a property of a crystalline solid, not an ion or a redox couple (Fe²⁺/Fe). Iron metal (Fe) has a body-centered cubic (bcc) structure with a lattice parameter of 2.866 Å.
+bd9e36f3592acd17,Silicon (Si) is not typically characterized by a standard reduction potential in the solid state. For the half-reaction Si⁴⁺ + 4e⁻ → Si(s), the standard potential is approximately -0.91 V vs. SHE, but this is for ions in solution.
+70629f983126d24f,The Fe²⁺/Fe couple refers to iron metal and its ion. Iron metal is a conductor and does not have a band gap.
+b4fcd610e33d247b,The coordination number for the complex ion [Fe(CN)₆]³⁻ is 6, defining its octahedral geometry, regardless of its state (solid or solution).
+d025347bad7268a6,Enthalpy of vaporization (ΔH_vap) is a property of a pure substance. NaCl is an ionic solid that sublimes/decomposes at high temperatures rather than vaporizing as a molecule. Its ΔH_vap is not a standard reported value, especially in a solvent.
+73b70437c3e46443,Similar to the previous question, KCl is an ionic solid. It does not have a standard enthalpy of vaporization for the pure compound in a solvent.
+8564f2e9a67bd46a,The enthalpy of dissolution (ΔH_diss) for toluene in water is approximately 1.5 kJ/mol (slightly endothermic) at 25 °C.
+94ce51fd43b22e06,The enthalpy of dissolution (ΔH_diss) for benzene in water is approximately 2.3 kJ/mol (endothermic) at 0 °C.
+eb6b39aabca0036b,The enthalpy of dissolution (ΔH_diss) for KCl in water is +17.2 kJ/mol (endothermic) at 1 atm.
+48461d08751f08bf,The solubility of aniline in water is miscible (infinite solubility).
+51e14fd1d75e5168,The entropy of dissolution (ΔS_diss) for naphthalene in water is negative, approximately -110 J/mol·K, at 25 °C.
+f84457a8ae8af130,The logP of nicotine is approximately 1.2. This property is intrinsic to the molecule and not dependent on the biological system (humans).
+f86075bcf69fc027,The logP of morphine is approximately 0.89.
+e17753663f3ea807,The oral bioavailability of codeine is approximately 90-100%.
+b446971625668b46,The oral bioavailability of acetaminophen (paracetamol) is approximately 85-98%.
+6ef79cdc82bdb816,Codeine's binding affinity (Ki) for the mu-opioid receptor is relatively weak, typically in the micromolar range (e.g., Ki ~ 0.2 - 1 µM). Its affinity is much lower than its metabolite, morphine.
+e5baacd5e69eba5a,The logP of codeine is approximately 1.2.
+ead297b630afbf9a,The logP of caffeine is approximately -0.07.
+2441060850e69226,Methanol has a refractive index of ~1.33. Acetic acid has a refractive index of ~1.37. Acetic acid has a higher refractive index due to its higher molecular polarizability, influenced by its larger molecular size and the presence of the carbonyl group.
+74d986891fd96dce,Order by increasing pKa (weakest acid first): Styrene (pKa ~43, CH acidity) < Anisole (pKa ~29-31, O-H acidity of conjugate acid) < Methanol (pKa ~15.5). The trend is explained by the stability of the conjugate base: the styryl anion is very unstable; the anisole conjugate acid's charge is stabilized by resonance with the ring; methanol's conjugate base (methoxide) is a strong base.
+52ccace8d142e99c,Order by increasing boiling point: Butane (BP -0.5°C) < Toluene (BP 110.6°C) < Methanol (BP 64.7°C). This trend is initially dominated by molecular weight (butane lowest), but methanol has a much higher BP than toluene despite lower MW due to strong hydrogen bonding.
+f0c9084193e85023,Order by increasing UV-Vis λmax (longest wavelength absorption last): Cyclohexane (λmax <200 nm, σ→σ*) < Methanol (λmax <200 nm, n→σ*) < Benzaldehyde (λmax ~280 nm, π→π* and n→π*). Benzaldehyde has the longest λmax due to its conjugated carbonyl chromophore.
+1ab51e1c7b349be0,The density of aniline is ~1.02 g/mL. The density of phenol is ~1.07 g/mL. Phenol is slightly denser due to its higher oxygen content and tighter molecular packing in the solid/liquid state.
+204f9736ada37aee,Order by increasing density: Butane (density of gas ~0.0012 g/mL, liquid ~0.57 g/mL at BP) < Naphthalene (density ~1.14 g/mL) < Pyridine (density ~0.98 g/mL). For liquids at 25°C: Pyridine (~0.98) < Naphthalene (solid, ~1.14). Butane is a gas at 25°C.
+6930276397102f00,The refractive index of toluene (~1.49) is larger than that of ethylamine (~1.37). Toluene has a larger, more polarizable aromatic electron cloud compared to the smaller, less polarizable ethylamine molecule.
+3495ebee6057ae1b,The density of pyridine (liquid, ~0.98 g/mL) is significantly larger than the density of butane (gas, ~0.0012 g/mL at 1 atm and 25°C). For the liquid phase (at low T), butane's density is ~0.57 g/mL, still less than pyridine.
+bacc3b40a546175a,The standard reduction potential for K⁺/K is -2.93 V. For TiO₂ (anatase), it's not a simple one-electron couple. The potential for TiO₂ + 4H⁺ + 4e⁻ → Ti + 2H₂O is ~ -0.89 V. K⁺ has a much more negative (less favorable) reduction potential, making it a much stronger reducing agent when metalized.
+9f15ea287f09eccb,LFSE is a property of transition metal complexes. Cu²⁺/Cu is not a complex. MnO₄⁻/Mn²⁺ is not a single complex. This question compares undefined entities. Cu²+ in an octahedral field can have an LFSE, but MnO₄⁻ is a tetrahedral complex with a different geometry. A direct comparison is not meaningful.
+b393249b64a7d4b8,The standard reduction potential for Cu²⁺/Cu is +0.34 V. For Fe²⁺/Fe it is -0.44 V. Cu²⁺ has a more positive potential, meaning it is more easily reduced than Fe²⁺. Copper is a weaker reducing agent than iron.
+3f3297796753d172,The lattice parameter of Silicon (Si, diamond cubic) is ~5.431 Å. K⁺ is an ion, not a lattice. Potassium metal (K) has a body-centered cubic lattice with a parameter of ~5.33 Å. Silicon has a slightly larger lattice parameter.
+38be853aa763f7c3,NaCl has an LFSE of zero because Na⁺ is not a transition metal ion (d⁰ configuration). Silicon is not a metal complex and has no LFSE. Both are zero.
+f7c450d1a3615f25,Germanium (Ge) is not characterized by a standard reduction potential for its solid form. Na⁺/Na has E° = -2.71 V. This comparison is not standard. Based on reactivity, Ge is less reactive than Na, so its reduction potential would be less negative.
+843294bcbf5054d6,Order by increasing coordination number: MnO₄⁻/Mn²⁺ (not a single entity) -> TiO₂ (anatase) (Ti coordination is 6) -> [Fe(H₂O)₆]²⁺ (Fe coordination is 6). This question is malformed as it mixes ions and solids. A typical trend for coordination number is not extractable.
+8761cecc0c59afbf,K⁺ is an ion, not a crystal. Potassium metal has a body-centered cubic structure. Germanium has a diamond cubic structure. They have completely different crystal structures and space groups due to their metallic vs covalent bonding.
+94c2709b79ae16e1,Ibuprofen has high oral bioavailability, often >80%. Warfarin also has very high oral bioavailability, ~100%. They are both well-absorbed. Warfarin may be slightly higher due to its high permeability, but both are essentially complete.
+1af08fd0c81a0092,This is a complex property to "order". Codeine is metabolized primarily by CYP2D6. Ibuprofen is metabolized by CYP2C9. Warfarin is metabolized by CYP2C9 and CYP3A4. They have different major metabolic pathways, not a single ordered trend.
+c4276ed8e78da519,Warfarin is metabolized mainly by CYP2C9 and CYP3A4. Aspirin (acetylsalicylic acid) is rapidly hydrolyzed to salicylic acid by esterases; salicylic acid is then metabolized by various UGTs and CYPs (e.g., CYP2C9). Their primary metabolic pathways are different (hydrolysis vs. oxidation).
+bc4f79ea90834b3e,This is not a quantifiable "larger" property. Ibuprofen is metabolized by CYP2C9. Nicotine is metabolized primarily by CYP2A6. They have different metabolic pathways.
+2e15aacc0b7c5103,Order by increasing binding affinity (lower Ki/Kd means higher affinity) for the mu-opioid receptor: Caffeine (no significant affinity) < Codeine (Ki ~0.2-1 µM) < Morphine (Ki ~1-10 nM). Morphine has the highest affinity (smallest Ki).
+69d355adec870b1e,The oral LD50 (rat) for caffeine is ~192 mg/kg. For codeine, it is ~427 mg/kg. Therefore, the LD50 of codeine is larger (less toxic) than that of caffeine. A larger LD50 means a higher dose is required to cause lethality.
+332eaf42c4a81f24,Order by increasing plasma half-life: Caffeine (~3-7 hours) < Paracetamol (~2-3 hours) < Warfarin (~40 hours). Warfarin has the longest half-life due to its high protein binding and complex metabolism.
+aed0f7fdec0545ac,This is not a quantifiable "larger" property. Acetaminophen is metabolized mainly by UGTs and SULTs, with a minor CYP2E1 pathway to NAPQI. Warfarin is metabolized by CYP2C9/CYP3A4. They are different pathways.
+bb026ebedc86918f,Na⁺ is a monatomic ion with a dipole moment of 0 D. C₂H₄ (ethylene) is a symmetric molecule with a dipole moment of 0 D. Therefore, neither is larger; both are zero.
+a173a1e01b6d2506,K⁺ is a single atom with no vibrational frequencies. CO is a diatomic molecule with a vibrational frequency of ~2143 cm⁻¹. Therefore, the vibrational frequency of CO is larger (exists, while K⁺'s is zero).
+3bbd1d0b59f1e749,H₂O has a HOMO-LUMO gap around 8-9 eV (calculated values can vary). K⁺ has a massive HOMO-LUMO gap (>30 eV). The gap for K⁺ is much larger because it is a stable closed-shell ion, while water's gap is smaller, reflecting its molecular nature.
+46efea58d16fb98f,Order by increasing dipole moment: K⁺ (0 D) < CO₂ (0 D) < C₂H₄ (0 D). All have zero dipole moment due to symmetry. This question has no trend for dipole moment. If considering quadrupole moments, the order would be different but not standard.
+e93fd096562bc656,Reaction barrier is not a standard property for these stable molecules without defining a specific reaction. For a common reaction like hydrogenation, C₂H₄ has a lower barrier than CO₂ due to the stability of the π bond vs. the kinetic inertness of CO₂.
+0ef901f1f23118c0,NH₃ has vibrational frequencies (e.g., symmetric bend ~950 cm⁻¹, asymmetric stretch ~3400 cm⁻¹). Na⁺ is a single atom with no vibrations. The vibrational frequencies of NH₃ are larger (exist).
+6d954b7e7c43e8d9,Order by increasing dipole moment: Na⁺ (0 D) = K⁺ (0 D) = CO₂ (0 D). All have zero dipole moment.
+e465815f890fe960,Reaction barrier is not defined for these molecules without a specific reaction. C₆₀ can undergo cycloadditions, while C₂H₄ undergoes additions. A general comparison is not possible.
+425f8b826fcdbb99,The solubility of ethanol in water is infinite (miscible). The solubility of toluene in water is very low (~0.5 g/L). Therefore, the solubility of ethanol is infinitely larger.
+ae2659738f8b4c9f,The enthalpy of dissolution for benzaldehyde in water is likely slightly endothermic. For propane, it is endothermic. Without exact data, benzaldehyde might have a less endothermic or slightly exothermic ΔH_diss due to possible weak hydration of the carbonyl group, but this is speculative. Propane's dissolution is purely hydrophobic and endothermic.
+ed467c300e77e651,Aniline is miscible with water. Acetone is also miscible with water. Both have very high solubility. Acetone might mix slightly more exothermically due to its ketone group being a better H-bond acceptor than aniline's amine (which is also a H-bond donor).
+a3fee874da17f06a,The heat capacity of acetone is higher than that of propane. Acetone (C₃H₆O) has more atoms and modes of motion (vibrations, rotations) compared to propane (C₃H₈), leading to a higher heat capacity. Cp(acetone) ~ 125 J/mol·K, Cp(propane) ~ 74 J/mol·K.
+f2d165ea05af1dca,The density of benzene at 100°C is ~0.86 g/mL. The density of aniline at 100°C is ~0.96 g/mL. Aniline is denser than benzene.
+bd51e569d6d6edc7,Order by enthalpy of dissolution (likely endothermicity): CH₄ (highly endothermic, hydrophobic) < CO₂ (moderately endothermic, some hydration) < Benzene (slightly endothermic). This is a rough estimate; CO₂'s ΔH_diss is ~25 kJ/mol, benzene's is ~2 kJ/mol, methane's is ~15 kJ/mol? This trend is complex.
+dae7bd90d63a2113,Benzaldehyde density ~1.04 g/mL. Naphthalene density ~1.14 g/mL (solid). Naphthalene is denser. At 100°C, naphthalene is a liquid with a density lower than its solid form but likely still higher than benzaldehyde.
+45268bd04c992306,Order by increasing density: CO₂ (gas, density << 1 g/mL) < Propane (gas, density << 1 g/mL) < NaCl (solid, density ~2.16 g/mL). For gases at 1 atm, CO₂ is denser than propane.
+c7f58596f33a24ee,The persistence half-life of N₂ is effectively infinite (very stable). Benzene has a half-life of days to weeks in the atmosphere. Therefore, the persistence half-life of N₂ is infinitely larger.
+03989d460d9e95bf,The aqueous solubility of phenol (~87 g/L) is much larger than that of toluene (~0.5 g/L). Phenol's solubility is larger due to hydrogen bonding with water.
+ed0f60b0abd1d214,Order by increasing Henry's law constant (lower solubility, higher H): DDT (H ~ very high, low solubility) > N₂ (H ~ 1600 Latm/mol) > CO₂ (H ~ 29.4 Latm/mol). DDT has the highest H constant (lowest solubility), followed by N₂, then CO₂.
+a4c9a8f81beb730c,PCBs have very high Henry's law constants (low solubility, volatile). O₂ has a Henry's constant of ~770 Latm/mol. PCBs have a much higher H constant than O₂, meaning they are much less soluble and more volatile.
+5528068980be2d37,The Bioconcentration Factor (BCF) of N₂ is 0 (it does not bioconcentrate). PCBs have very high BCF values (e.g., 10,000 to 1,000,000+). Therefore, the BCF of PCBs is vastly larger.
+d8ef7644a1c82d8a,The Henry's law constant for phenol is lower than for benzene. Phenol (H ~ 3-4 E-07 atm·m³/mol) is less volatile and more soluble than benzene (H ~ 5-6 E-03 atm·m³/mol). Therefore, the H constant of benzene is larger.
+f5ec5feae8c603b6,Order by increasing aqueous solubility: DDT (low, ~5 µg/L) < O₂ (moderate, ~40 mg/L) < CO₂ (high, ~1.45 g/L). DDT has the lowest solubility, O₂ is next, CO₂ has the highest solubility.
+ce00dadf373ead5e,N₂ has a Henry's constant of ~1600 Latm/mol. DDT has a very high H constant (~10-1000 Latm/mol, depending on congener). N₂ has a larger Henry's constant than most PCBs, meaning it is less soluble. Freshwater values are similar to standard values.
+91a9ac329b03b66d,Styrene refractive index ~1.55. Aniline refractive index ~1.58. Aniline has a slightly higher refractive index due to the presence of the nitrogen lone pair and its effect on polarizability.
+727157eac5fa812a,Benzaldehyde density ~1.04 g/mL. Aniline density ~1.02 g/mL. Benzaldehyde is slightly denser than aniline. In CDCl₃ solution, their densities would be very close to the solvent density (~1.50 g/mL) and not meaningfully different.
+d631df3e60140950,Order by ¹³C NMR chemical shifts (downfield shift): Propane (δ ~15-20 ppm) < Benzene (δ ~128 ppm) < Acetic acid (carbonyl δ ~178 ppm). The trend is explained by the increasing deshielding of the carbon atoms: aliphatic < aromatic < carbonyl.
+069c115e2b66746c,Order by increasing melting point: Ethanol (MP -114°C) < Acetic acid (MP 16.6°C) < Aniline (MP -6.3°C). Wait, this order is incorrect based on values. Correct order: Ethanol (-114) < Aniline (-6) < Acetic acid (17). The trend is based on molecular symmetry and intermolecular forces (H-bonding strength). Acetic acid dimers have strong H-bonds.
+c5b78daf0a46735f,Order by increasing UV-Vis λmax: Butane (λmax < 200 nm) < Ethylamine (λmax < 200 nm) < Phenol (λmax ~270 nm). Phenol has the longest λmax due to the chromophore of the benzene ring with the electron-donating OH group.
+9f095e3e648297e1,Styrene ¹³C NMR: alkene CH₂ ~114 ppm, alkene CH ~136 ppm, aromatic ~126-128 ppm. Aniline: carbons ortho to NH₂ ~115 ppm, meta ~129 ppm, para ~120 ppm. The chemical shifts are similar; the alkene carbons in styrene are comparable to the aromatic carbons in aniline. Neither is consistently "larger".
+aef2d97d0dd3dbb2,Order by increasing UV-Vis λmax: Butane (λmax < 200 nm) < Benzaldehyde (λmax ~280 nm) < Naphthalene (λmax ~275, 310, 330 nm - has longer wavelength bands). Naphthalene, with its larger conjugated system, has absorption at longer wavelengths than benzaldehyde.
+45eb64c0a06d036b,Order by increasing pKa (conjugate acid): Butane (pKa ~50) < Cyclohexane (pKa ~52) < Styrene (pKa ~43 for vinyl H). Wait, this is for C-H acidity. Correct order of acidity: Styrene (pKa~43) < Butane (pKa~50) < Cyclohexane (pKa~52). The styryl anion is stabilized by resonance with the phenyl ring.
+108ce0e58380e368,Germanium has a diamond cubic structure (space group Fd-3m). [Fe(CN)₆]³⁻ in a salt like K₃[Fe(CN)₆] has an orthorhombic structure (space group Pnma). They are completely different due to covalent network vs. ionic bonding.
+9449e0dc991cbb9f,Order by standard reduction potential (for relevant couples): TiO₂ (anatase) (E° ~ -0.89 V for TiO₂→Ti) < MnO₄⁻/Mn²⁺ (E° ~ +1.51 V) < TiO₂ (rutile) (E° similar to anatase, ~ -0.89 V). This order doesn't make sense as stated. The MnO₄⁻/Mn²⁺ couple has a very positive potential, while the TiO₂ couples are negative.
+4e1f98103448ac66,[Fe(CN)₆]³⁻ is a complex in solution/solid, not a semiconductor with a band gap. Silicon has a band gap of ~1.1 eV. This comparison is not meaningful.
+b8807417220c6f65,K⁺ is not a transition metal and has an LFSE of zero. [Cu(NH₃)₄]²⁺ is a transition metal complex with a significant LFSE (stabilization energy for d⁹ configuration in a square planar field). Therefore, the LFSE of [Cu(NH₃)₄]²⁺ is larger.
+eeb5fdc94d306805,[Fe(H₂O)₆]²⁺/Fe is not a standard couple. For Fe²⁺/Fe, E° = -0.44 V. Silicon's reduction potential (Si⁴⁺/Si) is ~ -0.91 V. Fe²⁺ has a more positive reduction potential than Si⁴⁺.
+d4d4c9c2ee33ebf2,Crystal structure is not a "larger" property. [Fe(H₂O)₆]²⁺ in a salt like FeSO₄·7H₂O has a monoclinic structure. Copper metal (Cu) has a face-centered cubic structure. They are different and not comparable on a size scale.
+4f7a26827283687f,Order by standard reduction potential: Na⁺/Na (E° = -2.71 V) < Fe²⁺/Fe (E° = -0.44 V) < Cu²⁺/Cu (E° = +0.34 V). This is the standard electrochemical series.
